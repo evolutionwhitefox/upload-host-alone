@@ -7555,6 +7555,7 @@ beagle.prod.tda.link
 beam.mjhlifesciences.com
 beam.telex.hu
 beamanalytics.b-cdn.net
+beamboons.com
 beamvolcano.com
 beancontrol.com
 beandelight.com
@@ -7764,6 +7765,7 @@ blinks.mindoktor.se
 blinks.outcomes4me.com
 blinkstest.mindoktor.se
 blisscalendar.com
+blissfulbackyard.com
 blissfulcrescendo.com
 blissfullagoon.com
 blitz-analytics-batch-server.blitz.gg
@@ -9005,6 +9007,7 @@ cloudjumbo.com
 cloudmetrics.xenforo.com
 cloudninefresh.com
 cloudwp.io
+clovehall.com
 cloverkeys.com
 cloverleaf.infor.com
 clp-mms.cloudpro.co.uk
@@ -14167,6 +14170,7 @@ frenchgerleman.actonservice.com
 frequentflesh.com
 freshatl.azurewebsites.net
 freshlyhuman.com
+freshoutlook.net
 fresnel-events.vimeocdn.com
 fridaymarketing.actonservice.com
 friedone.com
